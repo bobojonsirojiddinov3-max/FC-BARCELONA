@@ -1,0 +1,398 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    color: #222;
+}
+
+/* HEADER */
+
+.header {
+    background: #090202;
+    color: rgb(184, 170, 170);
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo h1 {
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #edbb00;
+}
+
+/* BANNER */
+
+.banner {
+    min-height: 500px;
+    background: linear-gradient(
+        120deg,
+        #000000,
+        #a50044
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 40px 20px;
+}
+
+.banner-content h2 {
+    font-size: 65px;
+    font-weight: 900;
+    margin-bottom: 15px;
+}
+
+.banner-content h3 {
+    color: #edbb00;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.banner-content p {
+    font-size: 19px;
+    margin-bottom: 35px;
+}
+
+.btn {
+    display: inline-block;
+    background: #edbb00;
+    color: #111;
+    text-decoration: none;
+    padding: 15px 35px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+/* SECTION TITLE */
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    color: #a50044;
+    margin-bottom: 45px;
+    position: relative;
+}
+
+.section-title::after {
+    content: "";
+    width: 80px;
+    height: 4px;
+    background: #004d98;
+    display: block;
+    margin: 15px auto;
+}
+
+/* ABOUT */
+
+.about {
+    padding: 80px 8%;
+    background: white;
+}
+
+.about-content {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.about-text {
+    text-align: center;
+}
+
+.about-text h3 {
+    font-size: 28px;
+    color: #004d98;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    font-size: 17px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.stats div {
+    background: #a50044;
+    color: white;
+    padding: 25px;
+    width: 180px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.stats div:hover {
+    background: #004d98;
+    transform: translateY(-7px);
+}
+
+.stats h3 {
+    color: white;
+    font-size: 25px;
+}
+
+/* PLAYERS */
+
+.players {
+    padding: 80px 7%;
+    background: #f4f4f4;
+}
+
+.player-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    padding: 35px 20px;
+    text-align: center;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    border-bottom: 5px solid #a50044;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.player-number {
+    background: #004d98;
+    color: white;
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    font-weight: bold;
+    margin: 0 auto 20px;
+}
+
+.card h3 {
+    font-size: 21px;
+    color: #a50044;
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.card span {
+    color: #004d98;
+    font-weight: bold;
+}
+
+/* TROPHIES */
+
+.trophies {
+    background: white;
+    padding: 80px 7%;
+}
+
+.trophy-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.trophy-card {
+    background: #004d98;
+    color: white;
+    padding: 35px 20px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.trophy-card:hover {
+    background: #a50044;
+    transform: scale(1.04);
+}
+
+.trophy-card h2 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.trophy-card h3 {
+    margin-bottom: 15px;
+    color: #edbb00;
+}
+
+/* HISTORY */
+
+.history {
+    padding: 80px 7%;
+    background: #f4f4f4;
+}
+
+.history-box {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    border-left: 7px solid #a50044;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.history-box h3 {
+    color: #004d98;
+    font-size: 23px;
+    margin-bottom: 10px;
+    margin-top: 25px;
+}
+
+.history-box h3:first-child {
+    margin-top: 0;
+}
+
+.history-box p {
+    line-height: 1.8;
+}
+
+/* FANS */
+
+.fans {
+    background: linear-gradient(120deg, #a50044, #004d98);
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.fans h2 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.fans p {
+    font-size: 18px;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.footer h2 {
+    color: #edbb00;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.footer p {
+    margin: 10px;
+    color: #ccc;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+
+    .header {
+        justify-content: center;
+        gap: 20px;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .player-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .trophy-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .banner-content h2 {
+        font-size: 45px;
+    }
+}
+
+@media (max-width: 550px) {
+
+    .player-container,
+    .trophy-container {
+        grid-template-columns: 1fr;
+    }
+
+    .banner-content h2 {
+        font-size: 35px;
+    }
+
+    .banner-content h3 {
+        font-size: 23px;
+    }
+
+    .section-title {
+        font-size: 25px;
+    }
+
+    .stats {
+        gap: 15px;
+    }
+
+    .history-box {
+        padding: 25px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+}
